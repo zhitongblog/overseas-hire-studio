@@ -1,0 +1,6 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+OVERSEAS_GIGS_KIT.md
+GITHUB_PROFILE_README.md

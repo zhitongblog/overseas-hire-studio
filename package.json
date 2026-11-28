@@ -1,0 +1,16 @@
+{
+  "name": "overseas-hire-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DO AI PM Studio — Independent AI Systems, Atlassian Forge/MCP & Edge MVP Engineering Studio (hire.doaipm.com)",
+  "scripts": {
+    "check": "node --check src/estimator.js && node --check src/ui.js && node --check worker/index.js && node --check test/studio.test.js",
+    "test": "node --test test/studio.test.js",
+    "dev": "npx wrangler dev"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {}
+}

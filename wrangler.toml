@@ -1,0 +1,7 @@
+name = "overseas-hire-studio"
+main = "worker/index.js"
+compatibility_date = "2026-11-01"
+
+routes = [
+  { pattern = "hire.doaipm.com", custom_domain = true }
+]
