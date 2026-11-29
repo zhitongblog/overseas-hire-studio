@@ -401,15 +401,24 @@ export function renderPage() {
         <ul class="pkg-list">${deliverables}</ul>
         <div class="pkg-footer">
           <div class="pkg-milestone">Billing: <strong>${escapeHtml(pkg.milestoneSummary)}</strong></div>
+          <a
+            href="${escapeHtml(pkg.contraUrl)}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn ${pkg.popular ? 'btn-primary' : 'btn-outline'} btn-full"
+            style="margin-bottom:8px;text-align:center;"
+          >
+            Book on Contra (Escrow) ↗
+          </a>
           <button
             type="button"
-            class="btn ${pkg.popular ? 'btn-primary' : 'btn-outline'} btn-full"
+            class="btn btn-outline btn-full"
             data-select-package="${escapeHtml(pkg.id)}"
             data-pkg-track="${escapeHtml(pkg.defaultTrack)}"
             data-pkg-complexity="${escapeHtml(pkg.defaultComplexity)}"
             data-pkg-addons="${escapeHtml(pkg.defaultAddons.join(','))}"
           >
-            Configure in Estimator →
+            Customize in Estimator →
           </button>
         </div>
       </article>
